@@ -51,4 +51,5 @@ Start with `reports/ICSR_Case_Intake_Validation_Report.md`, then review the sour
 
 ## Author
 
-Prepared as a learning/portfolio exercise. Add your own name and date before publishing if required by your course.
+Name: Kaiser Hassan mir
+Date: 18th, december, 2026
