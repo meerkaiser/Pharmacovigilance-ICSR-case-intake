@@ -32,3 +32,7 @@ This repository contains the completed deliverables for **Medical Coding and Nar
   - `V24` (*"swelling of lips and breathing difficulty"*) → **Hypersensitivity** (not *Anaphylactic reaction*) — Low confidence with follow-up query.
 - **Chronological Case Narrative (`AR-2026-0417`):** Organized strictly by date (2019 history → Aug 2026 baseline → 15 Sep Lomarex start → 28 Sep onset → 29 Sep admission & Lomarex stop → 30 Sep endoscopy → 03 Oct initial report → 04 Oct discharge → 06 Oct aspirin restart → 14 Oct follow-up), free of opinions or unstated facts.
 - **QC Checklist:** All 10 quality checks reviewed and passed.
+
+##Author
+Name: Kaiser Hassan mir
+Date: 19th, December, 2026
