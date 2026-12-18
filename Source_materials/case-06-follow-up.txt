@@ -1,0 +1,11 @@
+Follow-up information from a hospital
+=====================================
+All products, people and organisations here are fictional. Practice material only.
+
+Received: 12 Nov 2026, by e-mail from the medical records office, district hospital, Nashik.
+Reference given by the sender: "your query about our patient, male 58, Kymzora, pancreatitis, reported by Dr. A. Rao".
+
+Discharge summary extract: admitted 22 Oct 2026, discharged 28 Oct 2026. Abdominal ultrasound on 23 Oct showed
+multiple gallstones and a normal common bile duct. Triglycerides normal. Liver tests mildly raised on admission and
+normal on discharge. Final diagnosis: acute pancreatitis, mild. Outcome: recovered. Kymzora not restarted; the patient
+was switched to another diabetes medicine. Surgical review for the gallstones is planned in December.
