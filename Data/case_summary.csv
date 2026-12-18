@@ -1,0 +1,7 @@
+local_record_id,source_case,product,event_or_topic,validity_status,seriousness_assessment,expectedness_assessment,source_type,date_first_received,linked_record_or_note
+PV-2026-001,01,Felbrona,Itchy red rash on both forearms,Valid,Non-serious on information supplied,Expected - rash listed,Initial spontaneous HCP report,06 Nov 2026,No
+PV-2026-002,02,Kymzora,General hearsay about stomach problems/hospitalisation,Invalid individual case,Not assessable,Not assessable,Public email/enquiry,08 Nov 2026,No identifiable patient or specific event
+PV-2026-003,03,Kymzora,Acute pancreatitis,Valid,Serious - hospitalisation,Unexpected - not listed,Initial spontaneous HCP report,30 Oct 2026,Follow-up PV-2026-006
+PV-2026-004,04,Velunex,Fainting and postural dizziness,Valid,Seriousness not established; follow-up required,Syncope unlisted; dizziness listed,Initial spontaneous consumer report,09 Nov 2026,No
+PV-2026-005,05,Ostiva,"Hyponatraemia, confusion, tiredness",Valid,Serious - hospital admission,Hyponatraemia listed; confusion/tiredness unlisted,Literature,Not provided,No
+PV-2026-006,06,Kymzora,Follow-up: acute pancreatitis,Follow-up to PV-2026-003,Hospitalisation confirmed,No change; pancreatitis unlisted,Hospital medical-record follow-up,12 Nov 2026,Yes - PV-2026-003
