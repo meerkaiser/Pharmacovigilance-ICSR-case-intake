@@ -1,0 +1,128 @@
+
+Task 3 — Causality, Seriousness & Expectedness Assessment
+Pharmacovigilance ICSR Case Intake — Portfolio Project
+
+All products, people and organisations are fictional. Practice material only.
+Reference: reference_safety_information.pdf — Aranya Therapeutics RSI
+Methods: WHO-UMC + Naranjo (10 Questions) + ICH E2A Seriousness (6 Criteria) + Expectedness vs RSI
+
+HOW I ASSESSED
+1. Marked time to onset, other causes, dechallenge and rechallenge
+2. Answered all 10 Naranjo questions and checked if score matches judgement
+3. Chose WHO-UMC category with rationale
+4. Decided seriousness with 6 ICH E2A criteria
+5. Decided expectedness against RSI, including severity and specificity
+6. Marked expedited reporting
+
+Naranjo: 9+ Definite, 5-8 Probable, 1-4 Possible, 0 or less Doubtful
+Seriousness: Death / Life-threatening / Hospitalisation / Disability / Congenital Anomaly / Medically Important
+Expectedness: Expected = Listed in RSI. Unexpected = Not listed, OR more severe form of listed term.
+Expedited: Serious + Unexpected = SUSAR 15 days. Serious + Expected = 15 days. Non-Serious = Periodic.
+
+MASTER MATRIX
+C01 | Felbrona — Diarrhoea | Onset Day 3 | Other Causes No | Dechallenge Positive / Rechallenge Not Done | Naranjo 6 Probable | WHO-UMC Probable | Serious No | Expected | Expedited No — Periodic
+C02 | Corathin — Rhabdomyolysis | Onset 6 weeks + 10 days after fibrate | Other Causes Yes — Fibrate | Dechallenge Positive / Rechallenge Not Done | Naranjo 5 Probable | WHO-UMC Possible | Serious Yes — Hosp, Life-threat | Expected | Expedited Yes — 15 days
+C03 | Kymzora — Pancreatitis | Onset ~10 weeks | Other Causes Yes — Gallstones | Dechallenge Positive / Rechallenge Not Done | Naranjo 3 Possible | WHO-UMC Possible | Serious Yes — Hosp | UNEXPECTED | Expedited Yes — SUSAR 15 days
+C04 | Velunex — Peripheral Oedema | Onset ~2 weeks | Other Causes No | Dechallenge Dose-reduction Positive / Rechallenge Not Done | Naranjo 6 Probable | WHO-UMC Probable | Serious No | Expected | Expedited No — Periodic
+C05 | Ostiva — Hyponatraemia | Onset 2 weeks | Other Causes Yes — Thiazide | Dechallenge Positive / Rechallenge Not Done | Naranjo 5 Probable | WHO-UMC Possible | Serious Yes — Hosp | Expected | Expedited Yes — 15 days
+C06 | Lomarex — GI Bleed | Onset 13 days | Other Causes Yes — Aspirin | Dechallenge Positive / Rechallenge Not Done | Naranjo 4 Possible | WHO-UMC Possible | Serious Yes — Hosp, Transfusion | Expected | Expedited Yes — 15 days
+C07 | Tesorin — Drowsiness | Onset 2 hours | Other Causes No | Dechallenge Positive (night dosing) / Rechallenge Not Done | Naranjo 6 Probable | WHO-UMC Probable | Serious No | Expected | Expedited No — Periodic
+C08 | Dapralin — Hypoglycaemia | Onset Same day, skipped lunch | Other Causes Yes — Skipped meal + CKD | Dechallenge Dose-reduction Positive / Rechallenge Not Done | Naranjo 5 Probable | WHO-UMC Possible | Serious Yes — Medically Important (ER) | Expected | Expedited Yes — 15 days
+C09 | Felbrona — Anaphylaxis | Onset 20 mins, 1st tablet | Other Causes No | Dechallenge Positive / Rechallenge Not Done (Unethical) | Naranjo 7 Probable | WHO-UMC Probable | Serious Yes — Life-threat, Hosp | UNEXPECTED | Expedited Yes — SUSAR 15 days
+C10 | Velunex — Dizziness / Hypotension | Onset 3 days | Other Causes No | Dechallenge Positive / Rechallenge POSITIVE | Naranjo 9 Definite | WHO-UMC Certain | Serious No | Expected | Expedited No — Periodic
+
+DETAILED ASSESSMENT
+
+C01 — Felbrona / Diarrhoea
+Onset Day 3, No other cause, Dechallenge Positive, Rechallenge Not Done
+Naranjo 6 Probable: Q1 +1, Q2 +2, Q3 +1, Q4 0, Q5 +2, Q6 0, Q7 0, Q8 0, Q9 0, Q10 0 — Matches judgement: Yes
+WHO-UMC: Probable — Reasonable time, positive dechallenge, no other cause
+Seriousness: All 6 No = Non-Serious
+Expectedness: Expected — Diarrhoea listed in Felbrona RSI
+Expedited? No — Periodic
+
+C02 — Corathin / Rhabdomyolysis
+Onset 6 weeks + 10 days after fibrate, Other Cause YES — Fibrate, Dechallenge Positive, Rechallenge Not Done
+Naranjo 5 Probable: Q1 +1, Q2 +2, Q3 +1, Q4 0, Q5 -1, Q6 0, Q7 0, Q8 0, Q9 0, Q10 +1 (CK 12x ULN) — Matches: Yes, borderline
+WHO-UMC: Possible — Could be Corathin, fibrate, or interaction
+Seriousness: Life-threatening Yes, Hospitalisation Yes, Medically Important Yes = Serious
+Expectedness: Expected — Rhabdomyolysis listed in Corathin RSI
+Expedited? Yes — 15 days — Serious
+
+C03 — Kymzora / Pancreatitis
+Onset ~10 weeks, Other Cause YES — Gallstones, Dechallenge Positive, Rechallenge Not Done
+Naranjo 3 Possible: Q1 0, Q2 +2, Q3 +1, Q4 0, Q5 -1, Q6 0, Q7 0, Q8 0, Q9 0, Q10 +1 — Matches: Yes
+WHO-UMC: Possible — Gallstones explain it equally well
+Seriousness: Hospitalisation Yes, Medically Important Yes = Serious
+Expectedness: UNEXPECTED — Pancreatitis NOT in Kymzora RSI
+Expedited? Yes — SUSAR 15 days
+
+C04 — Velunex / Peripheral Oedema
+Onset ~2 weeks, No other cause, Dechallenge Dose-reduction Positive, Rechallenge Not Done
+Naranjo 6 Probable: Q1 +1, Q2 +2, Q3 0, Q4 0, Q5 +2, Q6 0, Q7 0, Q8 +1, Q9 0, Q10 0 — Matches: Yes
+WHO-UMC: Probable — Dose-response supports drug
+Seriousness: All 6 No = Non-Serious
+Expectedness: Expected — Peripheral Oedema listed in Velunex RSI
+Expedited? No — Periodic
+
+C05 — Ostiva / Hyponatraemia
+Onset 2 weeks, Other Cause YES — Thiazide, Dechallenge Positive, Rechallenge Not Done
+Naranjo 5 Probable: Q1 +1, Q2 +2, Q3 +1, Q4 0, Q5 -1, Q6 0, Q7 +1 (Na 121), Q8 0, Q9 0, Q10 +1 — Matches: Yes, borderline
+WHO-UMC: Possible — Thiazide is strong confounder
+Seriousness: Hospitalisation Yes, Medically Important Yes = Serious
+Expectedness: Expected — Hyponatraemia listed in Ostiva RSI
+Expedited? Yes — 15 days — Serious
+
+C06 — Lomarex / GI Bleed
+Onset 13 days, Other Cause YES — Aspirin, Dechallenge Positive, Rechallenge Not Done
+Naranjo 4 Possible: Q1 +1, Q2 +2, Q3 +1, Q4 0, Q5 -1, Q6 0, Q7 0, Q8 0, Q9 0, Q10 +1 (Endoscopy) — Matches: Yes
+WHO-UMC: Possible — NSAID + Aspirin interaction likely
+Seriousness: Life-threatening Yes, Hospitalisation Yes, Medically Important Yes = Serious
+Expectedness: Expected — GI Haemorrhage listed in Lomarex RSI (GI bleed = GI haemorrhage)
+Expedited? Yes — 15 days — Serious
+
+C07 — Tesorin / Drowsiness
+Onset 2 hours, No other cause, Dechallenge Positive (night dosing), Rechallenge Not Done
+Naranjo 6 Probable: Q1 +1, Q2 +2, Q3 +1, Q4 0, Q5 +2, Q6 0, Q7 0, Q8 0, Q9 0, Q10 0 — Matches: Yes
+WHO-UMC: Probable — Very short onset, resolves with timing change
+Seriousness: All 6 No = Non-Serious
+Expectedness: Expected — Drowsiness listed in Tesorin RSI
+Expedited? No — Periodic
+
+C08 — Dapralin / Hypoglycaemia
+Onset Same day, skipped lunch, Other Cause YES — Skipped meal + CKD, Dechallenge Dose-reduction Positive, Rechallenge Not Done
+Naranjo 5 Probable: Q1 +1, Q2 +2, Q3 0, Q4 0, Q5 -1, Q6 0, Q7 +1 (Glucose 48), Q8 +1, Q9 0, Q10 +1 — Matches: Yes, borderline
+WHO-UMC: Possible — Drug + missed meal + CKD together
+Seriousness: Medically Important Yes (ER) = Serious, even though sent home
+Expectedness: Expected — Hypoglycaemia listed in Dapralin RSI
+Expedited? Yes — 15 days — Serious
+
+C09 — Felbrona / Anaphylaxis
+Onset 20 mins after 1st tablet, No other cause, Dechallenge Positive, Rechallenge Not Done — Unethical
+Naranjo 7 Probable: Q1 0, Q2 +2, Q3 +1, Q4 0, Q5 +2, Q6 0, Q7 0, Q8 0, Q9 +1 (Earlier rash with similar antibiotic), Q10 +1 — Matches: Yes
+WHO-UMC: Probable — Highest ethical category, cannot be Certain without rechallenge
+Seriousness: Life-threatening Yes, Hospitalisation Yes, Medically Important Yes = Serious
+Expectedness: UNEXPECTED — Only Hypersensitivity listed. Per RSI Note, anaphylaxis is more severe form = Unexpected
+Expedited? Yes — SUSAR 15 days
+
+C10 — Velunex / Dizziness / Hypotension
+Onset 3 days, No other cause, Dechallenge Positive, Rechallenge POSITIVE — Returned in 2 days, BP 96/60
+Naranjo 9 Definite: Q1 +1, Q2 +2, Q3 +1, Q4 +2, Q5 +2, Q6 0, Q7 0, Q8 0, Q9 0, Q10 +1 — Matches: Yes
+WHO-UMC: Certain — Only case with positive rechallenge
+Seriousness: All 6 No = Non-Serious
+Expectedness: Expected — Dizziness + Hypotension both listed in Velunex RSI
+Expedited? No — Periodic. Certain causality does NOT mean Serious.
+
+CONCLUSION
+Expedited 15-Day (6): C02, C03, C05, C06, C08, C09
+SUSAR — Serious + Unexpected (2): C03, C09
+Non-Expedited — Periodic (4): C01, C04, C07, C10
+
+Key Learnings:
+1. Only C10 is Certain / Definite — only positive rechallenge.
+2. Serious alone still needs 15 days, even if Expected.
+3. C02, C05, C06, C08 drop to Possible on WHO-UMC because of competing cause, even when Naranjo says Probable. That mismatch is documented, not a mistake.
+
+Author: Kaiser Hassan Mir
+Date: 19 December 2026
+Repository: https://github.com/meerkaiser/Pharmacovigilance-ICSR-case-intake/tree/main/Task-3-causality-seriousness-assessment
